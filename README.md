@@ -1,4 +1,4 @@
-# Anime Say in C
+# Konata Say in C
 
 A beginner C command-line program that displays a message in a speech bubble alongside character art loaded from a text file.
 
